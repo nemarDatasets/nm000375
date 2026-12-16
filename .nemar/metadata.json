@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Neural interactions in the human frontal cortex dissociate reward and punishment learning (Combrisson et al., 2024): preprocessed SEEG high-gamma power, 16 patients (derivative)",
-  "description": "Preprocessed stereotactic EEG (SEEG) high-gamma power from 16 patients with pharmaco-resistant epilepsy performing a probabilistic instrumental learning task with reward and punishment conditions. The derivative data cover 248 bipolar derivations in the anterior insula, dorsolateral prefrontal cortex, lateral orbitofrontal cortex and ventromedial prefrontal cortex, time-locked to outcome. The data accompany an information-theoretic analysis that identified dissociable reward and punishment subsystems in the frontal cortex.",
-  "methods_description": "Depth iEEG was recorded with a Micromed system (512 or 1024 Hz) using Dixi electrodes, and bipolar derivations were computed between adjacent grey-matter contacts. Gamma power (50-100 Hz) was estimated with a multitaper transform, down-sampled to 256 Hz and time-locked to outcome. Patients performed a probabilistic instrumental learning task with reward and punishment cue pairs, and trial-wise prediction errors came from a Q-learning model.",
+  "description": "Preprocessed stereotactic EEG (SEEG) high-gamma power (50-100 Hz) from 16 patients with pharmaco-resistant focal epilepsy performing a probabilistic instrumental learning task with reward and punishment conditions. The data cover 248 bipolar derivations in the anterior insula, dorsolateral prefrontal cortex, lateral orbitofrontal cortex and ventromedial prefrontal cortex, time-locked to outcome. They support information-theoretic analyses showing dissociable reward (lOFC-vmPFC) and punishment (aINS-dlPFC) subsystems in the human frontal cortex. This is a derivative dataset repackaged from the authors' Dryad release; no raw iEEG is included.",
+  "methods_description": "Patients with depth electrodes (Dixi) performed 3-6 sessions of 96 trials of a probabilistic instrumental learning task with reward and punishment cue pairs (outcome probabilities 0.75/0.25). Original iEEG was recorded at 512 or 1024 Hz with a Micromed system. Bipolar derivations of grey-matter contacts were computed, and gamma power (50-100 Hz) was estimated by multitaper transform, down-sampled to 256 Hz and epoched from -0.5 to 1.5 s around the outcome. The authors' article also describes smoothing with a 10-point Savitzky-Golay filter; whether the released values include this smoothing is not stated in the release. Trial-wise prediction errors came from a Q-learning model.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -47,18 +47,33 @@
       "term": "reinforcement learning"
     },
     {
-      "term": "reward"
+      "term": "Reward",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "punishment"
-    },
-    {
-      "term": "prefrontal cortex"
+      "term": "Punishment",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "prediction error"
+    },
+    {
+      "term": "insula"
+    },
+    {
+      "term": "information theory"
+    },
+    {
+      "term": "probabilistic learning"
     }
   ],
   "related_identifiers": [
@@ -133,6 +148,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".log",
     ".md",
@@ -143,5 +159,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "fe57363d21488203b60a69a97ac80827a3ad2463206fbcdbdd450b20ee5610cf"
+  "source_hash": "ed2b8a123fd68ea6db4c9ae96ec61822207f478acc4e0c3c4a122adf6105c8dd"
 }
